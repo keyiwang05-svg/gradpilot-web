@@ -1,0 +1,321 @@
+{
+  "candidate_id": "demo_candidate_001",
+  "data_mode": "synthetic_demo",
+  "profile_version": "quick_profile_v1",
+  "product": "GradPilot",
+  "profile_note": "This is a synthetic demo profile created for MVP testing. Some scores and details are fictional and should be replaced by real user input in production.",
+  "academic_profile": {
+    "undergraduate_school": "Shenzhen University",
+    "school_tier": "Mainland China undergraduate university",
+    "major": "FinTech",
+    "minor": "Computer Science",
+    "degree_type": "Bachelor",
+    "percentage_average": "87.5/100",
+    "gpa": "3.62",
+    "gpa_scale": "4.0",
+    "major_average": "89/100",
+    "ranking": "Top 5%",
+    "relevant_courses": [
+      {
+        "course_name": "Financial Technology",
+        "category": "FinTech",
+        "grade": "91/100"
+      },
+      {
+        "course_name": "Financial Text Data Mining",
+        "category": "FinTech / NLP / Data Analytics",
+        "grade": "90/100"
+      },
+      {
+        "course_name": "Artificial Intelligence and Machine Learning",
+        "category": "AI / Machine Learning",
+        "grade": "88/100"
+      },
+      {
+        "course_name": "Probability and Mathematical Statistics",
+        "category": "Quantitative",
+        "grade": "84/100"
+      },
+      {
+        "course_name": "Database Management Systems",
+        "category": "Computer Science",
+        "grade": "86/100"
+      },
+      {
+        "course_name": "Python Programming",
+        "category": "Programming",
+        "grade": "90/100"
+      }
+    ]
+  },
+  "language_tests": {
+    "ielts": {
+      "taken": true,
+      "overall": "7.0",
+      "listening": "7.5",
+      "reading": "8.0",
+      "writing": "6.0",
+      "speaking": "6.5",
+      "planned_retake": true,
+      "notes": "Overall score is usable for many programs, but the writing subscore may create risk for programs with section minimums."
+    },
+    "toefl": {
+      "taken": false,
+      "total": "",
+      "reading": "",
+      "listening": "",
+      "speaking": "",
+      "writing": ""
+    },
+    "gre_gmat": {
+      "status": "Not taken yet / planning",
+      "test_type": "GRE",
+      "total": "",
+      "verbal": "",
+      "quant": "",
+      "writing": "",
+      "notes": "GRE/GMAT status may be a risk for analytics or information systems programs that require or strongly recommend standardized tests."
+    }
+  },
+  "goals_preferences": {
+    "target_roles": [
+      "AI Product Manager",
+      "FinTech Product Manager",
+      "Data Product Manager",
+      "AI Strategy / Technology Strategy"
+    ],
+    "target_directions": [
+      "AI Product",
+      "Technology Management",
+      "FinTech",
+      "Business Analytics",
+      "Data Product",
+      "Information Systems",
+      "HCI",
+      "Tech Policy"
+    ],
+    "preferred_regions": [
+      "US",
+      "UK",
+      "Hong Kong",
+      "Singapore",
+      "Europe"
+    ],
+    "risk_preference": "balanced",
+    "program_style": "career-oriented / balanced",
+    "budget_range": "Medium to High",
+    "target_intake": "Fall 2027"
+  },
+  "experience_text": "1. Built a GRE Flashcards Web App with flashcards, spaced repetition, quiz modules, wrong-book, favorites, daily learning plan and user behavior tracking. The project had around 200+ early users and 9000+ user behavior events. 2. Designed an AI Competitive Analysis Agent system with multiple agent roles, including data collection, schema extraction, claim generation, evidence checking and report generation. 3. Operated a Xiaohongshu vocabulary learning account using a repeatable 10-second short-video format and comment-based active recall. 4. Completed coursework in Financial Text Data Mining, covering NLP, text classification and financial text analysis. 5. Preparing for AI product manager roles with interest in AI agents, data-driven product iteration, FinTech products and human-centered AI.",
+  "experiences": [
+    {
+      "id": "exp_001",
+      "type": "project",
+      "title": "GRE Flashcards Web App",
+      "organization": "Personal Project",
+      "duration_months": 2,
+      "role": "Product Designer and Developer",
+      "description": "Built a GRE vocabulary learning web app with flashcards, spaced repetition, quiz modules, wrong-book, favorites, daily learning plan and user behavior tracking.",
+      "skills": [
+        "Product Design",
+        "Frontend Development",
+        "User Behavior Analysis",
+        "Learning Product",
+        "Data-driven Iteration",
+        "Retention Analysis"
+      ],
+      "domain_tags": [
+        "AI Product",
+        "Data Product",
+        "HCI",
+        "EdTech",
+        "User Growth"
+      ],
+      "evidence": [
+        "Demo link",
+        "User behavior data",
+        "User feedback",
+        "Iteration records"
+      ],
+      "impact": {
+        "users": "200+ early users",
+        "feedback_count": "20+ feedback messages",
+        "behavior_events": "9000+ user behavior events"
+      },
+      "application_value": "Strong supporting experience for AI Product, Data Product, HCI, EdTech and Information Systems programs."
+    },
+    {
+      "id": "exp_002",
+      "type": "project",
+      "title": "AI Competitive Analysis Agent",
+      "organization": "Course / Competition / Personal Project",
+      "duration_months": 1,
+      "role": "Product Planner / Agent Workflow Designer",
+      "description": "Designed an AI-driven competitor analysis agent system that simulates a digital research team and supports information collection, schema extraction, claim generation, evidence checking and structured report output.",
+      "skills": [
+        "Agent Workflow Design",
+        "Schema Design",
+        "Information Extraction",
+        "Claim Verification",
+        "Market Research",
+        "Product Analysis"
+      ],
+      "domain_tags": [
+        "AI Product",
+        "Technology Management",
+        "Agent System",
+        "Business Analytics",
+        "Information Systems"
+      ],
+      "evidence": [
+        "System framework",
+        "Agent role design",
+        "Product requirement document",
+        "Demo plan"
+      ],
+      "impact": {
+        "project_stage": "MVP planning and demo development"
+      },
+      "application_value": "Strong supporting experience for AI Product, Technology Management, Information Systems and Business Analytics programs."
+    },
+    {
+      "id": "exp_003",
+      "type": "project",
+      "title": "Word Assassin Xiaohongshu Vocabulary Account",
+      "organization": "Xiaohongshu / Personal Media Project",
+      "duration_months": 2,
+      "role": "Content Strategist and Operator",
+      "description": "Operated a vocabulary learning account using a standardized 10-second short-video format. The account combined IELTS vocabulary, visualized scenes, AI voice, subtitles, countdown and comment-section dictation to encourage active recall.",
+      "skills": [
+        "Content Strategy",
+        "User Engagement",
+        "Growth Experiment",
+        "Digital Marketing",
+        "Learning Content Design",
+        "Social Media Analytics"
+      ],
+      "domain_tags": [
+        "Marketing Analytics",
+        "User Growth",
+        "EdTech",
+        "Digital Strategy",
+        "Product Marketing"
+      ],
+      "evidence": [
+        "Xiaohongshu posts",
+        "Content templates",
+        "Engagement data",
+        "User comments"
+      ],
+      "impact": {
+        "platform": "Xiaohongshu",
+        "content_format": "10-second vocabulary learning videos"
+      },
+      "application_value": "Medium supporting experience for Marketing Analytics, EdTech, Digital Strategy and user engagement narratives."
+    },
+    {
+      "id": "exp_004",
+      "type": "coursework",
+      "title": "Financial Text Data Mining Coursework",
+      "organization": "University Course",
+      "duration_months": 1,
+      "role": "Student / Analyst",
+      "description": "Studied financial text mining and AI-related methods, including NLP, text classification, financial text analysis and applications of machine learning in financial scenarios.",
+      "skills": [
+        "Financial Text Mining",
+        "NLP",
+        "Text Classification",
+        "Financial Data Analysis",
+        "Machine Learning",
+        "Python"
+      ],
+      "domain_tags": [
+        "FinTech",
+        "Business Analytics",
+        "Data Science",
+        "AI in Finance"
+      ],
+      "evidence": [
+        "Course notes",
+        "Course project",
+        "Presentation",
+        "Report"
+      ],
+      "impact": {
+        "academic_context": "FinTech-related coursework"
+      },
+      "application_value": "Supporting experience for FinTech, Business Analytics, Financial Analytics and AI in Finance programs."
+    },
+    {
+      "id": "exp_005",
+      "type": "competition",
+      "title": "Digital Marketing Course Presentation",
+      "organization": "University Course",
+      "duration_months": 1,
+      "role": "Strategy Analyst / Presenter",
+      "description": "Analyzed a Xiaohongshu vocabulary account as a digital marketing case, connecting content strategy, user interaction, platform distribution and marketing theory.",
+      "skills": [
+        "Marketing Analysis",
+        "Presentation",
+        "Strategy Thinking",
+        "User Insight",
+        "Data Interpretation"
+      ],
+      "domain_tags": [
+        "Business Analytics",
+        "Marketing Analytics",
+        "Digital Strategy",
+        "User Growth"
+      ],
+      "evidence": [
+        "Presentation slides",
+        "Course report",
+        "Content performance analysis"
+      ],
+      "impact": {
+        "academic_context": "Digital transformation and new marketing practice course"
+      },
+      "application_value": "Auxiliary experience for Business Analytics, Marketing Analytics and digital strategy programs."
+    }
+  ],
+  "application_readiness": {
+    "sop_ready": false,
+    "cv_ready": true,
+    "recommendation_letters_ready": false,
+    "portfolio_ready": true,
+    "project_demo_ready": true,
+    "school_list_ready": false,
+    "notes": "The candidate has several strong project-based experiences, but still needs to clarify the main application direction and convert projects into a coherent application narrative."
+  },
+  "initial_diagnosis_hypothesis": {
+    "strongest_directions": [
+      "AI Product / Technology Management",
+      "Information Systems / Data Product",
+      "FinTech / Digital Finance",
+      "Business Analytics"
+    ],
+    "possible_extension_directions": [
+      "HCI / EdTech",
+      "Tech Policy / AI Governance"
+    ],
+    "less_recommended_directions": [
+      "Pure Computer Science",
+      "Pure Quantitative Finance",
+      "Pure Finance Research"
+    ],
+    "main_strengths": [
+      "Cross-disciplinary FinTech background",
+      "Real product project experience",
+      "AI agent and product analysis project",
+      "User behavior and growth data awareness",
+      "Ability to connect finance, technology, product and data"
+    ],
+    "main_risks": [
+      "IELTS writing subscore may affect programs with strict section requirements",
+      "GRE / GMAT status may be risky for some US analytics and information systems programs",
+      "Formal research experience is limited",
+      "Technical depth needs clearer evidence for highly quantitative programs",
+      "Application narrative needs to be narrowed across AI Product, FinTech and Data Product"
+    ]
+  }
+}

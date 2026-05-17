@@ -1,0 +1,1233 @@
+[
+  {
+    "id": "cmu_mscf",
+    "school": "Carnegie Mellon University",
+    "program_name": "Master of Science in Computational Finance",
+    "degree": "MSCF",
+    "country": "US",
+    "city": "Pittsburgh / New York City",
+    "duration": "Need official verification",
+    "category": [
+      "FinTech",
+      "Computational Finance",
+      "Quant Finance",
+      "Financial Engineering",
+      "Data Product"
+    ],
+    "program_focus": "An interdisciplinary quantitative finance programme combining finance, mathematics, statistics, data science, and computer science for careers in computational and quantitative finance.",
+    "target_roles": [
+      "Quantitative Analyst",
+      "Quantitative Researcher",
+      "Trading / Risk Analyst",
+      "FinTech Analyst",
+      "Financial Data Scientist"
+    ],
+    "academic_orientation": "career-oriented with strong quantitative and technical intensity",
+    "intensity": {
+      "technical": 5,
+      "business": 3,
+      "policy": 1,
+      "research": 3,
+      "quantitative": 5,
+      "product": 1
+    },
+    "preferred_background": [
+      "Mathematics",
+      "Statistics",
+      "Computer Science",
+      "Engineering",
+      "Finance",
+      "Economics",
+      "Quantitative background"
+    ],
+    "core_keywords": [
+      "quantitative finance",
+      "computational finance",
+      "statistics",
+      "data science",
+      "mathematics",
+      "computer science",
+      "financial markets",
+      "programming"
+    ],
+    "requirements": {
+      "gpa": "Need official verification",
+      "language": "Need official verification",
+      "ielts_min": "Need official verification",
+      "ielts_subscores": "Need official verification",
+      "toefl_min": "Need official verification",
+      "gre_gmat": "Need official verification",
+      "prerequisites": [
+        "Calculus I and II",
+        "Linear algebra",
+        "Calculus-based probability",
+        "At least one semester of object-oriented programming such as C++, Java, Python, or C#"
+      ],
+      "portfolio": "Not required / need official verification",
+      "deadline": "Need official verification"
+    },
+    "application_notes": [
+      "Strong mathematical, statistical, and programming foundations are important.",
+      "This is more suitable for quantitative finance than AI product management.",
+      "For a FinTech-background applicant, it is a reach/risky option if quant and programming evidence is not strong."
+    ],
+    "fit_logic": {
+      "best_for": [
+        "Students targeting quantitative finance, computational finance, trading, risk, or financial data roles",
+        "Applicants with strong math, statistics, programming, and financial market interest"
+      ],
+      "not_best_for": [
+        "Students mainly seeking AI product management training",
+        "Students with weak math/programming background",
+        "Students who prefer business strategy over technical finance"
+      ],
+      "strong_supporting_experiences": [
+        "quantitative finance project",
+        "financial data analysis project",
+        "Python / C++ / Java programming project",
+        "machine learning for finance project",
+        "trading / risk / pricing project"
+      ],
+      "risk_factors": [
+        "Weak calculus, probability, statistics, or linear algebra foundation",
+        "Limited programming evidence",
+        "No clear interest in quantitative finance careers"
+      ]
+    },
+    "difficulty_level": "Reach",
+    "official_url": "https://www.cmu.edu/mscf/index.html",
+    "last_verified": "2026-05-17",
+    "confidence": "high"
+  },
+  {
+    "id": "hku_mffintech",
+    "school": "The University of Hong Kong",
+    "program_name": "Master of Finance in Financial Technology",
+    "degree": "Master of Finance in Financial Technology",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "duration": "Need official verification",
+    "category": [
+      "FinTech",
+      "Digital Finance",
+      "AI in Finance",
+      "Financial Analytics",
+      "Tech Policy"
+    ],
+    "program_focus": "A FinTech-focused finance master jointly offered across business, computing/data science, and law, balancing quantitative skills, AI/NLP, big data, and legal/regulatory aspects of FinTech.",
+    "target_roles": [
+      "FinTech Product Manager",
+      "Digital Finance Analyst",
+      "Financial Technology Consultant",
+      "Banking Technology Analyst",
+      "Risk / Regulation Technology Analyst"
+    ],
+    "academic_orientation": "career-oriented with interdisciplinary finance, technology, and law elements",
+    "intensity": {
+      "technical": 4,
+      "business": 4,
+      "policy": 3,
+      "research": 2,
+      "quantitative": 4,
+      "product": 3
+    },
+    "preferred_background": [
+      "Finance",
+      "Business",
+      "Economics",
+      "Computer Science",
+      "Data Science",
+      "Engineering",
+      "FinTech-related background"
+    ],
+    "core_keywords": [
+      "FinTech",
+      "big data",
+      "AI",
+      "natural language processing",
+      "financial projects",
+      "cybersecurity",
+      "data protection",
+      "smart contracts",
+      "financial regulation"
+    ],
+    "requirements": {
+      "gpa": "Need official verification",
+      "language": "Need official verification",
+      "ielts_min": "Need official verification",
+      "ielts_subscores": "Need official verification",
+      "toefl_min": "Need official verification",
+      "gre_gmat": "Need official verification",
+      "prerequisites": [
+        "Need official verification"
+      ],
+      "portfolio": "Need official verification",
+      "deadline": "Need official verification"
+    },
+    "application_notes": [
+      "This programme is a strong fit for applicants with finance + technology + data analysis narratives.",
+      "It can support a FinTech product, digital finance, AI in finance, or regulatory technology story.",
+      "Need to verify exact admission requirements and language requirements from the current admissions page."
+    ],
+    "fit_logic": {
+      "best_for": [
+        "Students with finance, business, data, or computing background interested in FinTech",
+        "Applicants who want to connect AI/data technology with real financial services",
+        "Students interested in Hong Kong as a FinTech and financial hub"
+      ],
+      "not_best_for": [
+        "Students seeking pure computer science training",
+        "Students seeking pure quantitative finance without law/regulation/business exposure",
+        "Students with no finance or technology narrative"
+      ],
+      "strong_supporting_experiences": [
+        "FinTech course project",
+        "financial data mining project",
+        "AI product project in finance",
+        "banking / securities / consulting internship",
+        "regulatory technology or blockchain project"
+      ],
+      "risk_factors": [
+        "Unclear reason for choosing Hong Kong / FinTech",
+        "Weak evidence of finance or data capability",
+        "No understanding of how technology applies to financial services"
+      ]
+    },
+    "difficulty_level": "Match",
+    "official_url": "https://www.hkufintech.com/",
+    "last_verified": "2026-05-17",
+    "confidence": "medium"
+  },
+  {
+    "id": "berkeley_mims",
+    "school": "University of California, Berkeley",
+    "program_name": "Master of Information Management and Systems",
+    "degree": "MIMS",
+    "country": "US",
+    "city": "Berkeley",
+    "duration": "2 years",
+    "category": [
+      "AI Product",
+      "Information Systems",
+      "HCI",
+      "Data Product",
+      "Tech Policy",
+      "Technology Management"
+    ],
+    "program_focus": "A two-year STEM-designated professional master’s programme for technology leaders, AI/UX/data-oriented decision-makers, and information professionals working at the intersection of data, design, policy, and technology.",
+    "target_roles": [
+      "AI Product Manager",
+      "Product Manager",
+      "UX Researcher",
+      "Data Product Manager",
+      "Information Systems Analyst",
+      "Technology Policy Analyst"
+    ],
+    "academic_orientation": "balanced professional programme with project, internship, and interdisciplinary components",
+    "intensity": {
+      "technical": 4,
+      "business": 3,
+      "policy": 3,
+      "research": 3,
+      "quantitative": 4,
+      "product": 5
+    },
+    "preferred_background": [
+      "Information Systems",
+      "Computer Science",
+      "Data Science",
+      "Business",
+      "Social Science",
+      "Design",
+      "Interdisciplinary technology background"
+    ],
+    "core_keywords": [
+      "AI",
+      "UX",
+      "ethical technology",
+      "information systems",
+      "data",
+      "public good",
+      "product management",
+      "HCI",
+      "information policy"
+    ],
+    "requirements": {
+      "gpa": "Need official verification",
+      "language": "Need official verification",
+      "ielts_min": "Need official verification",
+      "ielts_subscores": "Need official verification",
+      "toefl_min": "Need official verification",
+      "gre_gmat": "Need official verification",
+      "prerequisites": [
+        "Need official verification",
+        "Programming proficiency may be relevant based on admissions materials"
+      ],
+      "portfolio": "Need official verification",
+      "deadline": "Need official verification"
+    },
+    "application_notes": [
+      "Strong fit for AI product, UX, data product, and responsible technology narratives.",
+      "Applicant should explain how past projects connect to information systems, users, data, and social impact.",
+      "Internship and final project structure makes it strong for product-oriented applicants."
+    ],
+    "fit_logic": {
+      "best_for": [
+        "Students interested in AI product, UX, HCI, data product, responsible technology, or information policy",
+        "Applicants with product projects, data projects, user research, or social-tech interests"
+      ],
+      "not_best_for": [
+        "Students seeking pure finance or pure quantitative finance",
+        "Students seeking pure CS research",
+        "Applicants without any technology, data, product, or user-centered narrative"
+      ],
+      "strong_supporting_experiences": [
+        "AI product project",
+        "user behavior analytics project",
+        "HCI / UX research project",
+        "data product project",
+        "technology policy or responsible AI project",
+        "web app / SaaS product demo"
+      ],
+      "risk_factors": [
+        "Unclear fit between business/finance background and information systems",
+        "Weak user-centered or technology-centered narrative",
+        "No concrete product/data/project evidence"
+      ]
+    },
+    "difficulty_level": "Reach",
+    "official_url": "https://www.ischool.berkeley.edu/programs/mims",
+    "last_verified": "2026-05-17",
+    "confidence": "high"
+  },
+  {
+    "id": "ucl_fintech_msc",
+    "school": "University College London",
+    "program_name": "Financial Technology MSc",
+    "degree": "MSc",
+    "country": "UK",
+    "city": "London",
+    "duration": "1 calendar year",
+    "category": [
+      "FinTech",
+      "Digital Finance",
+      "AI in Finance",
+      "Data Product",
+      "Technology Management"
+    ],
+    "program_focus": "A one-year, computer-science-first FinTech MSc covering blockchain, machine learning applications in finance, finance principles, programming, business strategy, quantitative finance, algorithmic trading, database technologies, and financial policy/regulation.",
+    "target_roles": [
+      "FinTech Product Manager",
+      "Technology Analyst in Financial Services",
+      "Financial Data Analyst",
+      "Blockchain / Digital Finance Analyst",
+      "FinTech Consultant"
+    ],
+    "academic_orientation": "career-oriented with technical, finance, and project/dissertation components",
+    "intensity": {
+      "technical": 5,
+      "business": 3,
+      "policy": 3,
+      "research": 3,
+      "quantitative": 5,
+      "product": 3
+    },
+    "preferred_background": [
+      "Computer Science",
+      "Mathematics",
+      "Statistics",
+      "Physics",
+      "Engineering",
+      "Quantitative subject",
+      "STEM background"
+    ],
+    "core_keywords": [
+      "FinTech",
+      "blockchain",
+      "machine learning",
+      "finance",
+      "programming",
+      "business strategy",
+      "quantitative finance",
+      "algorithmic trading",
+      "financial policy",
+      "regulation"
+    ],
+    "requirements": {
+      "gpa": "Minimum upper second-class UK Bachelor's degree or international equivalent in computer science, mathematics, statistics, physics, engineering, or similarly quantitative subject",
+      "language": "UCL English Level 3",
+      "ielts_min": "Need official verification from UCL English Level 3 page",
+      "ielts_subscores": "Need official verification from UCL English Level 3 page",
+      "toefl_min": "Need official verification from UCL English Level 3 page",
+      "gre_gmat": "Need official verification",
+      "prerequisites": [
+        "Quantitative academic background",
+        "Programming experience in Python, C++ or Matlab is an advantage but not mandatory",
+        "Good knowledge of linear algebra, statistics and probability theory assumed"
+      ],
+      "portfolio": "Not required / need official verification",
+      "deadline": "Visa applicants: 20 Oct 2025 – 27 Mar 2026; non-visa applicants: 20 Oct 2025 – 28 Aug 2026 for 2026/27 entry"
+    },
+    "application_notes": [
+      "Strong fit for STEM/quantitative applicants targeting technology-driven finance.",
+      "Programming and quantitative preparation are important.",
+      "For a finance/FinTech applicant, the risk is whether the technical foundation is strong enough."
+    ],
+    "fit_logic": {
+      "best_for": [
+        "Students with STEM, quantitative, finance + coding, or FinTech background",
+        "Applicants targeting AI/data/blockchain applications in financial services",
+        "Students who want a London-based one-year technical FinTech programme"
+      ],
+      "not_best_for": [
+        "Students with very weak programming and quantitative background",
+        "Students seeking a pure business/management programme",
+        "Students who do not want a computer-science-first FinTech curriculum"
+      ],
+      "strong_supporting_experiences": [
+        "financial technology project",
+        "machine learning for finance project",
+        "Python / database / blockchain project",
+        "financial data mining project",
+        "AI product project in financial services"
+      ],
+      "risk_factors": [
+        "Weak linear algebra, statistics, probability, or programming background",
+        "No clear career goal in technology-driven finance",
+        "IELTS subscore risk if English Level 3 requirement is not met"
+      ]
+    },
+    "difficulty_level": "Reach",
+    "official_url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/financial-technology-msc",
+    "last_verified": "2026-05-17",
+    "confidence": "high"
+  },
+  {
+    "id": "edinburgh_quantum_informatics_cdt",
+    "school": "University of Edinburgh / Quantum Informatics CDT",
+    "program_name": "EPSRC Centre for Doctoral Training in Quantum Informatics",
+    "degree": "PhD / Centre for Doctoral Training",
+    "country": "UK",
+    "city": "Edinburgh / multi-institution CDT",
+    "duration": "4 years",
+    "category": [
+      "Quantum Computing",
+      "Computer Science",
+      "Research",
+      "Technology Policy"
+    ],
+    "program_focus": "A doctoral training programme in quantum informatics, bridging computer science, mathematics, physics, and engineering, with attention to commercial and societal impacts.",
+    "target_roles": [
+      "PhD Researcher",
+      "Quantum Computing Researcher",
+      "Research Scientist",
+      "Deep Tech Researcher"
+    ],
+    "academic_orientation": "research-oriented doctoral training",
+    "intensity": {
+      "technical": 5,
+      "business": 1,
+      "policy": 2,
+      "research": 5,
+      "quantitative": 5,
+      "product": 1
+    },
+    "preferred_background": [
+      "Computer Science",
+      "Mathematics",
+      "Physics",
+      "Engineering",
+      "Quantum information background"
+    ],
+    "core_keywords": [
+      "quantum informatics",
+      "quantum hardware",
+      "quantum software",
+      "computer science",
+      "mathematics",
+      "physics",
+      "engineering",
+      "doctoral training"
+    ],
+    "requirements": {
+      "gpa": "Need official verification",
+      "language": "Need official verification",
+      "ielts_min": "Need official verification",
+      "ielts_subscores": "Need official verification",
+      "toefl_min": "Need official verification",
+      "gre_gmat": "Need official verification",
+      "prerequisites": [
+        "Strong quantitative and technical background",
+        "Need official verification"
+      ],
+      "portfolio": "Need official verification",
+      "deadline": "2026 entry appears closed on official CDT site; need official verification for next cycle"
+    },
+    "application_notes": [
+      "This is not an MSc/Master's taught programme.",
+      "It should be excluded from the GradPilot MSc project-matching MVP unless you want to include PhD/research routes.",
+      "It is too research-heavy and too far from AI Product / FinTech MSc matching."
+    ],
+    "fit_logic": {
+      "best_for": [
+        "Applicants targeting PhD-level quantum computing or quantum informatics research",
+        "Students with strong CS/math/physics/engineering preparation"
+      ],
+      "not_best_for": [
+        "Students looking for MSc taught programmes",
+        "Students targeting AI product, FinTech product, or business analytics master’s programmes",
+        "Applicants without quantum/physics/deep technical research interests"
+      ],
+      "strong_supporting_experiences": [
+        "quantum computing research",
+        "physics/math research",
+        "advanced CS research",
+        "research publication"
+      ],
+      "risk_factors": [
+        "Not an MSc programme",
+        "Very research-intensive",
+        "Application cycle may be closed",
+        "Poor fit for a product/FinTech master’s MVP"
+      ]
+    },
+    "difficulty_level": "Out of Scope",
+    "exclude_from_mvp": true,
+    "official_url": "https://www.quantuminformatics-cdt.ac.uk/",
+    "last_verified": "2026-05-17",
+    "confidence": "high"
+  },
+  {
+    "id": "kcl_computational_finance_msc",
+    "school": "King's College London",
+    "program_name": "Computational Finance MSc",
+    "degree": "MSc",
+    "country": "UK",
+    "city": "London",
+    "duration": "Need official verification",
+    "category": [
+      "Computational Finance",
+      "FinTech",
+      "Financial Analytics",
+      "Data Product",
+      "Quant Finance"
+    ],
+    "program_focus": "A computational finance MSc focused on modern financial technology, electronic trading, distributed-ledger technology, high-frequency trading, systematic risk, financial contagion, machine learning, software engineering, and financial systems.",
+    "target_roles": [
+      "Computational Finance Analyst",
+      "FinTech Analyst",
+      "Trading / Risk Analyst",
+      "Financial Data Analyst",
+      "Quantitative Technology Analyst"
+    ],
+    "academic_orientation": "career-oriented with strong technical and computational project components",
+    "intensity": {
+      "technical": 5,
+      "business": 2,
+      "policy": 1,
+      "research": 3,
+      "quantitative": 5,
+      "product": 2
+    },
+    "preferred_background": [
+      "Computer Science",
+      "Mathematics",
+      "Statistics",
+      "Physics",
+      "Natural Science",
+      "Electronic Engineering",
+      "Engineering",
+      "Operations Research",
+      "Relevant quantitative discipline"
+    ],
+    "core_keywords": [
+      "computational finance",
+      "FinTech",
+      "electronic trading",
+      "distributed ledger technology",
+      "big data analytics",
+      "agent-based modelling",
+      "machine learning",
+      "software engineering",
+      "risk management"
+    ],
+    "requirements": {
+      "gpa": "Minimum high 2:1 undergraduate degree with final mark of at least 65% or above, or international equivalent",
+      "language": "King's English language band B",
+      "ielts_min": "Need official verification from King's Band B page",
+      "ielts_subscores": "Need official verification from King's Band B page",
+      "toefl_min": "Need official verification from King's Band B page",
+      "gre_gmat": "Need official verification",
+      "prerequisites": [
+        "Relevant quantitative discipline",
+        "Sound background in calculus, trigonometry, linear algebra, vectors and matrix mathematics",
+        "Competent computer programming close to end-of-first-year BSc Computer Science level"
+      ],
+      "portfolio": "Not required / need official verification",
+      "deadline": "Need official verification"
+    },
+    "application_notes": [
+      "Strong fit for computational finance and technical FinTech.",
+      "Application requires a clearly quantitative and programming-capable profile.",
+      "Less suitable for applicants whose main target is AI product management rather than finance technology."
+    ],
+    "fit_logic": {
+      "best_for": [
+        "Students with CS, quantitative, engineering, math, or finance technology interests",
+        "Applicants targeting trading, risk, financial systems, or FinTech analytics roles"
+      ],
+      "not_best_for": [
+        "Students with weak programming background",
+        "Students with weak mathematics foundation",
+        "Students looking mainly for management, product, or business strategy training"
+      ],
+      "strong_supporting_experiences": [
+        "financial data analysis project",
+        "Python / programming project",
+        "machine learning project",
+        "risk modelling project",
+        "trading or blockchain-related project"
+      ],
+      "risk_factors": [
+        "Insufficient programming level",
+        "Insufficient advanced math background",
+        "Unclear connection between applicant experience and computational finance"
+      ]
+    },
+    "difficulty_level": "Reach",
+    "official_url": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/computational-finance-msc",
+    "last_verified": "2026-05-17",
+    "confidence": "high"
+  },
+  {
+    "id": "nus_msba",
+    "school": "National University of Singapore",
+    "program_name": "Master of Science in Business Analytics",
+    "degree": "MSc",
+    "country": "Singapore",
+    "city": "Singapore",
+    "duration": "Need official verification",
+    "category": [
+      "Business Analytics",
+      "Data Product",
+      "AI Product",
+      "Data Science",
+      "Technology Management"
+    ],
+    "program_focus": "A business analytics master’s programme co-designed by NUS Business School and NUS Computing, combining analytics, machine learning, managerial economics, data management, operations research, industry experience, and vertical analytics tracks.",
+    "target_roles": [
+      "Business Analyst",
+      "Data Analyst",
+      "Data Product Manager",
+      "Analytics Consultant",
+      "AI / Data Strategy Analyst"
+    ],
+    "academic_orientation": "career-oriented with strong analytics and industry components",
+    "intensity": {
+      "technical": 4,
+      "business": 5,
+      "policy": 1,
+      "research": 2,
+      "quantitative": 5,
+      "product": 4
+    },
+    "preferred_background": [
+      "Business",
+      "Computing",
+      "Economics",
+      "Engineering",
+      "Mathematics",
+      "Science",
+      "Statistics",
+      "Relevant work experience"
+    ],
+    "core_keywords": [
+      "business analytics",
+      "data management",
+      "operations research",
+      "machine learning",
+      "advanced analytics",
+      "deep learning",
+      "consumer data analytics",
+      "financial and risk analytics",
+      "industry projects"
+    ],
+    "requirements": {
+      "gpa": "Good Bachelor's degree, preferably with good honours classification",
+      "language": "Need official verification",
+      "ielts_min": "Need official verification",
+      "ielts_subscores": "Need official verification",
+      "toefl_min": "Need official verification",
+      "gre_gmat": "Good quantitative score in GRE/GMAT is highly recommended from AY2025/26 onwards",
+      "prerequisites": [
+        "Strong mathematics foundation",
+        "Relevant academic or work background in business, computing, economics, engineering, mathematics, science or statistics"
+      ],
+      "portfolio": "Not required / need official verification",
+      "deadline": "For AY2026/27 August intake: opens 6 Oct 2025, closes 31 Jan 2026"
+    },
+    "application_notes": [
+      "Strong fit for applicants targeting data product, analytics, and AI/data-driven business roles.",
+      "A strong quant/GRE or GMAT profile can strengthen the application.",
+      "Good for applicants who can connect product, data, and business decision-making."
+    ],
+    "fit_logic": {
+      "best_for": [
+        "Students targeting business analytics, data product, analytics consulting, or AI/data strategy",
+        "Applicants with data analysis, Python/SQL, business analysis, or product analytics experience"
+      ],
+      "not_best_for": [
+        "Students seeking pure finance or pure CS",
+        "Students with weak math/statistics background",
+        "Applicants without a data/business problem-solving narrative"
+      ],
+      "strong_supporting_experiences": [
+        "user behavior analytics project",
+        "business analytics project",
+        "data mining project",
+        "SQL / Python / ML project",
+        "growth analytics project",
+        "financial/risk analytics project"
+      ],
+      "risk_factors": [
+        "Weak quantitative evidence",
+        "No GRE/GMAT or weak quant signal if applicant needs it",
+        "Experience too product/marketing-heavy without data analysis proof"
+      ]
+    },
+    "difficulty_level": "Reach",
+    "official_url": "https://msba.nus.edu.sg/",
+    "last_verified": "2026-05-17",
+    "confidence": "high"
+  },
+  {
+    "id": "ntu_msc_fintech",
+    "school": "Nanyang Technological University",
+    "program_name": "Master of Science in Financial Technology",
+    "degree": "MSc",
+    "country": "Singapore",
+    "city": "Singapore",
+    "duration": "1 year full-time / 2 years part-time",
+    "category": [
+      "FinTech",
+      "Digital Finance",
+      "AI in Finance",
+      "Data Product",
+      "Technology Management"
+    ],
+    "program_focus": "A coursework-based FinTech MSc built on data science, artificial intelligence, and information technology, with specialisations in Intelligent Process Automation and Digital Financial Services.",
+    "target_roles": [
+      "FinTech Product Manager",
+      "Digital Financial Services Analyst",
+      "AI in Finance Analyst",
+      "Robo-advisory / Automation Analyst",
+      "Blockchain / Cryptography Finance Analyst"
+    ],
+    "academic_orientation": "career-oriented coursework programme",
+    "intensity": {
+      "technical": 4,
+      "business": 3,
+      "policy": 2,
+      "research": 2,
+      "quantitative": 4,
+      "product": 3
+    },
+    "preferred_background": [
+      "Quantitative majors",
+      "Business",
+      "Finance",
+      "Computer Science",
+      "Data Science",
+      "Engineering",
+      "Relevant working experience preferred"
+    ],
+    "core_keywords": [
+      "FinTech",
+      "data science",
+      "artificial intelligence",
+      "information technology",
+      "financial automation",
+      "robo-advisors",
+      "blockchain",
+      "digital financial services",
+      "financial inclusion"
+    ],
+    "requirements": {
+      "gpa": "Good Bachelor's Degree in a relevant programme such as quantitative majors or business",
+      "language": "TOEFL 85 or IELTS 6.0 for graduates of universities where English is not the medium of instruction",
+      "ielts_min": "6.0",
+      "ielts_subscores": "Need official verification",
+      "toefl_min": "85",
+      "gre_gmat": "Good GMAT or GRE score is preferred but not required",
+      "prerequisites": [
+        "Relevant academic background such as quantitative majors or business",
+        "Relevant working experience preferred but not required"
+      ],
+      "portfolio": "Not required / need official verification",
+      "deadline": "Need official verification"
+    },
+    "application_notes": [
+      "Strong fit for finance + AI/data/IT applicants.",
+      "Compared with quant-finance-heavy programmes, it is more applied FinTech and digital finance oriented.",
+      "Work experience is preferred but not required."
+    ],
+    "fit_logic": {
+      "best_for": [
+        "Students with finance, business, quantitative, or computing background interested in applied FinTech",
+        "Applicants targeting digital financial services, AI in finance, automation, blockchain, or financial inclusion"
+      ],
+      "not_best_for": [
+        "Students seeking pure CS research",
+        "Students seeking pure financial engineering or trading roles",
+        "Applicants with no finance/technology connection"
+      ],
+      "strong_supporting_experiences": [
+        "FinTech project",
+        "AI application project",
+        "financial data project",
+        "blockchain / digital payment / robo-advisor project",
+        "banking or financial technology internship"
+      ],
+      "risk_factors": [
+        "No clear FinTech career goal",
+        "Weak technical/data evidence",
+        "Language subscore details need further verification"
+      ]
+    },
+    "difficulty_level": "Match",
+    "official_url": "https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-financial-technology",
+    "last_verified": "2026-05-17",
+    "confidence": "high"
+  },
+  {
+    "id": "epfl_digital_humanities_msc",
+    "school": "EPFL",
+    "program_name": "Master of Science in Digital Humanities",
+    "degree": "MSc",
+    "country": "Switzerland",
+    "city": "Lausanne",
+    "duration": "120 ECTS",
+    "category": [
+      "Digital Humanities",
+      "HCI",
+      "Data Product",
+      "AI Product",
+      "EdTech",
+      "Human-Centered AI"
+    ],
+    "program_focus": "An interdisciplinary programme combining data science, computer science, user experience, cultural and social contexts, and real-world applications of digital tools.",
+    "target_roles": [
+      "UX Designer",
+      "Data Scientist",
+      "AI Specialist for Creative Industries",
+      "Digital Humanities Engineer",
+      "Human-Centered Technology Researcher",
+      "Data Journalist"
+    ],
+    "academic_orientation": "balanced, with strong technical training and interdisciplinary/human-centered application",
+    "intensity": {
+      "technical": 4,
+      "business": 2,
+      "policy": 2,
+      "research": 4,
+      "quantitative": 4,
+      "product": 4
+    },
+    "preferred_background": [
+      "Computer Science",
+      "Communication Systems",
+      "Mathematics",
+      "Physics",
+      "Electrical and Electronic Engineering",
+      "Microengineering",
+      "Data Science",
+      "Science or Engineering-related background"
+    ],
+    "core_keywords": [
+      "digital humanities",
+      "data science",
+      "human-centered technology",
+      "user experience",
+      "algorithms",
+      "databases",
+      "archives",
+      "cultural data",
+      "social media data",
+      "digital tools"
+    ],
+    "requirements": {
+      "gpa": "Excellent academic records expected for non-EPFL degrees / need official verification",
+      "language": "English",
+      "ielts_min": "Need official verification",
+      "ielts_subscores": "Need official verification",
+      "toefl_min": "Need official verification",
+      "gre_gmat": "Need official verification",
+      "prerequisites": [
+        "Programming",
+        "Algebra",
+        "Statistics",
+        "Signal processing"
+      ],
+      "portfolio": "Need official verification",
+      "deadline": "Need official verification"
+    },
+    "application_notes": [
+      "This programme is useful for applicants who want to connect data science, AI, UX, culture, and human-centered technology.",
+      "It is not a pure product management programme, but it can strongly support HCI, EdTech, AI Product, and responsible technology narratives.",
+      "Applicants from finance/business backgrounds need to prove sufficient technical preparation."
+    ],
+    "fit_logic": {
+      "best_for": [
+        "Students interested in human-centered AI, HCI, digital culture, data-driven social systems, and technology for creative or educational contexts",
+        "Applicants with product, data, UX, education technology, or social media analytics projects",
+        "Students who want a technically rigorous but interdisciplinary European master’s route"
+      ],
+      "not_best_for": [
+        "Students seeking pure business analytics or finance training",
+        "Students with weak programming/statistics background",
+        "Students who only want a direct PM/management curriculum"
+      ],
+      "strong_supporting_experiences": [
+        "learning product project",
+        "UX or user research project",
+        "data visualization project",
+        "social media data analysis project",
+        "AI-assisted education project",
+        "digital culture or media technology project"
+      ],
+      "risk_factors": [
+        "Weak technical prerequisites",
+        "No clear human-centered technology narrative",
+        "Finance/FinTech background may need stronger explanation for transition",
+        "Less directly aligned with traditional finance or business analytics careers"
+      ]
+    },
+    "difficulty_level": "Reach",
+    "official_url": "https://www.epfl.ch/education/master/programs/digital-humanities/",
+    "last_verified": "2026-05-17",
+    "confidence": "high"
+  },
+  {
+    "id": "umich_msi",
+    "school": "University of Michigan",
+    "program_name": "Master of Science in Information",
+    "degree": "MSI",
+    "country": "US",
+    "city": "Ann Arbor",
+    "duration": "Usually 2 years; 48 credits",
+    "category": [
+      "Information Systems",
+      "AI Product",
+      "Data Product",
+      "HCI",
+      "UX Research",
+      "Product Management",
+      "Business Analytics"
+    ],
+    "program_focus": "A flexible information science master’s programme with pathways such as Big Data Analytics, Product Management, UX Research and Design, and User-Centered Agile Development.",
+    "target_roles": [
+      "Product Manager",
+      "AI Product Manager",
+      "UX Researcher",
+      "Data Analyst",
+      "Data Product Manager",
+      "Information Systems Analyst",
+      "User-Centered Design Researcher"
+    ],
+    "academic_orientation": "career-oriented and interdisciplinary, with client-based projects, internships, and pathway-based curriculum",
+    "intensity": {
+      "technical": 4,
+      "business": 3,
+      "policy": 2,
+      "research": 3,
+      "quantitative": 4,
+      "product": 5
+    },
+    "preferred_background": [
+      "Humanities",
+      "Social Sciences",
+      "Fine Arts",
+      "Law",
+      "Business",
+      "Education",
+      "Engineering",
+      "Health Sciences",
+      "Interdisciplinary background"
+    ],
+    "core_keywords": [
+      "information science",
+      "big data analytics",
+      "product management",
+      "UX research",
+      "user-centered design",
+      "programming",
+      "client-based projects",
+      "information systems"
+    ],
+    "requirements": {
+      "gpa": "GPA of at least 3.0 on a 4.0 scale is preferred",
+      "language": "Required for non-native English speakers unless exempt",
+      "ielts_min": "7.5+ overall recommended",
+      "ielts_subscores": "Need official verification",
+      "toefl_min": "New TOEFL scale: 5+ overall and 5+ each section recommended; previous TOEFL scale: 102+ overall and 25+ each section recommended",
+      "gre_gmat": "Need official verification",
+      "prerequisites": [
+        "Bachelor's degree or international equivalent",
+        "SI 506 Programming I is part of the first-semester core"
+      ],
+      "portfolio": "Not required; optional portfolio/published materials may be linked in Additional Information",
+      "deadline": "International applicants extended deadline: May 15; scholarship first consideration deadline: Jan. 15"
+    },
+    "application_notes": [
+      "Very strong fit for AI Product, UX, HCI, Data Product, and Product Management directions.",
+      "The programme accepts academically diverse backgrounds, which is useful for finance/business + tech applicants.",
+      "For a FinTech-background applicant, the key is to explain the transition from finance/data/product experience into information systems and user-centered technology."
+    ],
+    "fit_logic": {
+      "best_for": [
+        "Students targeting AI Product, UX Research, Data Product, Product Management, or information systems roles",
+        "Applicants with product projects, data projects, user research, learning product, or web app experience",
+        "Students who want a flexible US iSchool programme with technical and human-centered options"
+      ],
+      "not_best_for": [
+        "Students seeking pure finance or quantitative finance",
+        "Students seeking a pure CS research master’s",
+        "Applicants with no product, user, data, or technology narrative"
+      ],
+      "strong_supporting_experiences": [
+        "GRE Flashcards learning product",
+        "AI competitive analysis agent",
+        "user behavior analytics project",
+        "UX or user research project",
+        "data analytics project",
+        "product management internship or project"
+      ],
+      "risk_factors": [
+        "Need clear explanation of why information science rather than finance or business analytics",
+        "Weak programming/data evidence may reduce fit for Big Data Analytics direction",
+        "IELTS 7.5 recommended may be a language risk if current score is lower"
+      ]
+    },
+    "difficulty_level": "Reach",
+    "official_url": "https://si.umich.edu/programs/master-science-information",
+    "last_verified": "2026-05-17",
+    "confidence": "high"
+  },
+  {
+    "id": "gatech_msa",
+    "school": "Georgia Institute of Technology",
+    "program_name": "Master of Science in Analytics",
+    "degree": "MS Analytics",
+    "country": "US",
+    "city": "Atlanta",
+    "duration": "1 year; 36 credits",
+    "category": [
+      "Business Analytics",
+      "Data Product",
+      "Data Science",
+      "AI Product",
+      "Computational Data Analytics"
+    ],
+    "program_focus": "A one-year interdisciplinary analytics programme combining computing, statistics, operations research, business, machine learning, data management, and an applied analytics practicum.",
+    "target_roles": [
+      "Data Scientist",
+      "Business Analyst",
+      "Data Product Manager",
+      "Analytics Consultant",
+      "Machine Learning Analyst",
+      "AI/Data Strategy Analyst"
+    ],
+    "academic_orientation": "career-oriented, intensive, quantitative, and applied",
+    "intensity": {
+      "technical": 5,
+      "business": 4,
+      "policy": 1,
+      "research": 2,
+      "quantitative": 5,
+      "product": 3
+    },
+    "preferred_background": [
+      "Mathematics",
+      "Statistics",
+      "Computer Science",
+      "Engineering",
+      "Business",
+      "Economics",
+      "Quantitative or technical background",
+      "Applicants with data science and analytics potential"
+    ],
+    "core_keywords": [
+      "analytics",
+      "data science",
+      "machine learning",
+      "visualization",
+      "data pipelining",
+      "statistics",
+      "operations research",
+      "business analytics",
+      "computational data analytics",
+      "applied practicum"
+    ],
+    "requirements": {
+      "gpa": "Need official verification",
+      "language": "International applicants must submit TOEFL, IELTS, or GT Language Institute scores unless exempt",
+      "ielts_min": "7.5",
+      "ielts_subscores": "Reading 6.5, Listening 6.5, Speaking 6.5, Writing 5.5",
+      "toefl_min": "New TOEFL scale: 5 or higher total, minimum section scores of 4",
+      "gre_gmat": "GRE or GMAT required; no GRE/GMAT waivers",
+      "prerequisites": [
+        "Four-year bachelor's degree or equivalent",
+        "Calculus",
+        "Probability/Statistics",
+        "Basic Linear Algebra",
+        "High-level programming language such as Python, C/C++, Java, FORTRAN"
+      ],
+      "portfolio": "Not required / need official verification",
+      "deadline": "Fall 2026 priority deadline: Jan. 1; late deadline: March 2"
+    },
+    "application_notes": [
+      "Very strong fit for applicants targeting analytics, data product, data science, or AI/data strategy.",
+      "It is less product/HCI-oriented than iSchool programmes, but stronger in quantitative analytics and applied data science.",
+      "GRE/GMAT is a hard requirement, so it is risky for applicants who do not plan to test."
+    ],
+    "fit_logic": {
+      "best_for": [
+        "Students with strong quantitative, programming, and analytics preparation",
+        "Applicants targeting data science, analytics consulting, business analytics, or data product roles",
+        "Students who want a fast, intensive one-year US STEM analytics programme"
+      ],
+      "not_best_for": [
+        "Students avoiding GRE/GMAT",
+        "Students with weak math/programming background",
+        "Students whose main interest is UX, HCI, or policy rather than analytics"
+      ],
+      "strong_supporting_experiences": [
+        "user behavior analytics project",
+        "business analytics project",
+        "financial text mining project",
+        "Python / machine learning project",
+        "SQL / data pipeline project",
+        "growth analytics or product analytics project"
+      ],
+      "risk_factors": [
+        "GRE/GMAT required",
+        "High quantitative and programming expectations",
+        "IELTS 7.5 and subscore requirements may be challenging",
+        "Application is highly selective"
+      ]
+    },
+    "difficulty_level": "Reach",
+    "official_url": "https://www.analytics.gatech.edu/",
+    "last_verified": "2026-05-17",
+    "confidence": "high"
+  },
+  {
+    "id": "uw_msim",
+    "school": "University of Washington",
+    "program_name": "Master of Science in Information Management",
+    "degree": "MSIM",
+    "country": "US",
+    "city": "Seattle",
+    "duration": "Varies by track and mode; Early-Career, Early-Career Accelerated, and Mid-Career tracks available",
+    "category": [
+      "Information Systems",
+      "AI Product",
+      "Data Product",
+      "Business Intelligence",
+      "Product Management",
+      "UX",
+      "Technology Management"
+    ],
+    "program_focus": "A STEM-designated information management programme focused on information systems, organizational strategy, productivity, data-driven planning, ethics, and real-world information problems, with specializations including AI, Business Intelligence, Data Science, Product/Project Management and Consulting, and User Experience.",
+    "target_roles": [
+      "AI Product Manager",
+      "Data Product Manager",
+      "Business Intelligence Analyst",
+      "Information Systems Manager",
+      "Product / Project Manager",
+      "UX Analyst",
+      "Technology Consultant"
+    ],
+    "academic_orientation": "career-oriented and flexible, with residential and online options",
+    "intensity": {
+      "technical": 4,
+      "business": 4,
+      "policy": 2,
+      "research": 2,
+      "quantitative": 4,
+      "product": 5
+    },
+    "preferred_background": [
+      "Any undergraduate discipline",
+      "Information systems",
+      "Business",
+      "Computer Science",
+      "Data Science",
+      "Social Science",
+      "Engineering",
+      "Professional experience for Mid-Career track"
+    ],
+    "core_keywords": [
+      "information management",
+      "artificial intelligence",
+      "business intelligence",
+      "data science",
+      "information architecture",
+      "product management",
+      "project management",
+      "consulting",
+      "user experience",
+      "ethics"
+    ],
+    "requirements": {
+      "gpa": "UW Graduate School minimum GPA requirement: 3.0; applicants below 3.0 may apply but need to demonstrate readiness",
+      "language": "Non-native English speakers must meet UW English language proficiency requirements",
+      "ielts_min": "7.0",
+      "ielts_subscores": "Need official verification",
+      "toefl_min": "100",
+      "gre_gmat": "Applicants with undergraduate degree outside the U.S. or Canada must submit official GRE scores; Mid-Career applicants are exempt",
+      "prerequisites": [
+        "Undergraduate degree or higher in any discipline",
+        "Mid-Career applicants require five years of relevant post-undergraduate professional experience"
+      ],
+      "portfolio": "Need official verification",
+      "deadline": "Autumn 2026 residential application opens Sept. 1, 2025; detailed timeline requires official verification"
+    },
+    "application_notes": [
+      "Strong fit for AI Product, information systems, product/project management, business intelligence, and data product applicants.",
+      "Seattle location and product/data specializations are highly relevant for technology-career-oriented students.",
+      "International applicants educated outside the U.S. or Canada need to pay attention to GRE requirement."
+    ],
+    "fit_logic": {
+      "best_for": [
+        "Students targeting AI Product, data product, business intelligence, product/project management, UX, or tech consulting",
+        "Applicants with product projects, data projects, AI application experience, or business/technology hybrid background",
+        "Students who want an information management route rather than pure CS or pure analytics"
+      ],
+      "not_best_for": [
+        "Students seeking pure quantitative finance",
+        "Students seeking pure ML/CS research",
+        "International applicants who do not want to take GRE and are not eligible for exemption"
+      ],
+      "strong_supporting_experiences": [
+        "AI product project",
+        "GRE Flashcards learning product",
+        "business intelligence or dashboard project",
+        "data science project",
+        "product/project management project",
+        "UX or user research project",
+        "technology consulting or market research project"
+      ],
+      "risk_factors": [
+        "GRE requirement for applicants with undergraduate degree outside U.S. or Canada",
+        "Need clear specialization selection",
+        "Need to explain fit with information management rather than generic business analytics",
+        "IELTS/TOEFL requirements must be verified for subscore details"
+      ]
+    },
+    "difficulty_level": "Match",
+    "official_url": "https://ischool.uw.edu/programs/msim",
+    "last_verified": "2026-05-17",
+    "confidence": "high"
+  }
+]
