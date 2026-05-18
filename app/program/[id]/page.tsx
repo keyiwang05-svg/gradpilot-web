@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import programs from "../../../src/data/programs.json";
 import candidate from "../../../src/data/sampleCandidate.json";
 import { calculateFit } from "../../../src/lib/scoring";
-import AiProgramAnalysis from "../../../src/components/AiProgramAnalysis";
+import ClarificationAgent from "../../../src/components/ClarificationAgent";
 
 export function generateStaticParams() {
   return (programs as any[])
@@ -261,10 +261,9 @@ export default async function ProgramDetailPage({
             </p>
           )}
         </section>
-<AiProgramAnalysis
-  candidate={candidate}
+<ClarificationAgent
+  defaultCandidate={candidate}
   program={program}
-  fit={fit}
 />
         <section className="mb-8 grid gap-6 md:grid-cols-2">
           <div className="rounded-3xl bg-white p-6 shadow-sm">
